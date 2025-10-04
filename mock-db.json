@@ -1,0 +1,18 @@
+{
+  "students": [
+    { "id": 1, "firstName": "Khushi", "lastName": "Chauhan", "roll": "MCA123", "issuedBooks": [101] }
+  ],
+  "books": [
+    { "id": 101, "title": "Let Us C", "author": "Yashwant Kanetkar", "available": false },
+    { "id": 102, "title": "DBMS", "author": "Korth", "available": true }
+  ],
+  "overdue": [
+    { "id": 1, "studentId": "MCA123", "studentName": "Khushi Chauhan", "daysOverdue": 5 }
+  ],
+  "admins": [
+    { "id": "a1", "name": "Librarian", "active": true }
+  ],
+  "branches": [
+    { "id": 1, "name": "Main Library" }
+  ]
+}
